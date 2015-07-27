@@ -47,9 +47,12 @@ Features
 
 Reference
 ====
-[How to build MadEdit-Mod under Linux](/madedit-mod/wiki/How-to-compile-MadEdit-Mod-under-Linux/)
-[MadEdit-Mod Key/Shortcut List](/p/madedit-mod/wiki/Key%20Mapping/)
-[MadPython Introduction](/p/madedit-mod/wiki/MadPython%20Introduction/)
+[How to build MadEdit-Mod under Linux](/LiMinggang/madedit-mod/wiki/How-to-compile-MadEdit-Mod-under-Linux/)
+
+[MadEdit-Mod Key/Shortcut List](/LiMinggang/madedit-mod/wiki/Key-Mapping/)
+
+[MadPython Introduction](/LiMinggang/madedit-mod/wiki/MadPython-Introduction/)
+
 
  ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- -----
 
@@ -63,14 +66,25 @@ Minggang Li <minggang.li@gmail.com>
 Links:
 ====
 [MadEdit](http://sourceforge.net/projects/madedit/)
+
 [MadEdit-Mod](http://sourceforge.net/projects/madedit-mod/)
+
 [wxWidgets](http://www.wxwidgets.org)
+
 [wxDevCpp](http://wxdsgn.sourceforge.net)
+
 [Boost](http://www.boost.org)
+
 [Python](http://www.python.org)
+
 [Open Clip Art Library](http://www.openclipart.org)
+
 [CPP-Markdown](http://sourceforge.net/projects/cpp-markdown/)
+
 [Hunspell](https://sourceforge.net/projects/hunspell/)
+
 [Astyle](https://sourceforge.net/projects/astyle/)
+
 [OpenOffice](http://www.openoffice.org/)
+
 [Dictionary download](http://archive.services.openoffice.org/pub/mirror/OpenOffice.org/contrib/dictionaries/)
