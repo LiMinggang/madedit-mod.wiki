@@ -47,7 +47,7 @@ Features
 
 Reference
 ====
-[How to build MadEdit-Mod under Linux](/madedit-mod/wiki/wiki/How-to-compile-MadEdit-Mod-under-Linux/)
+[How to build MadEdit-Mod under Linux](/madedit-mod/wiki/How-to-compile-MadEdit-Mod-under-Linux/)
 [MadEdit-Mod Key/Shortcut List](/p/madedit-mod/wiki/Key%20Mapping/)
 [MadPython Introduction](/p/madedit-mod/wiki/MadPython%20Introduction/)
 
