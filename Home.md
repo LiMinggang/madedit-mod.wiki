@@ -74,6 +74,3 @@ Links:
 [Astyle](https://sourceforge.net/projects/astyle/)
 [OpenOffice](http://www.openoffice.org/)
 [Dictionary download](http://archive.services.openoffice.org/pub/mirror/OpenOffice.org/contrib/dictionaries/)
- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- -----
-[[members limit=20]]
-[[download_button]]
