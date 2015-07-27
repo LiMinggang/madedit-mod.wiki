@@ -27,7 +27,6 @@ Note: The APIs are listed as C++ functions.
 
 
 C++ Key word|In Python's world
-
 ------------|------------------
 void        |No return value
 int         |integer
