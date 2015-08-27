@@ -17,7 +17,7 @@ Compile wxWidgets and boost_python
 * Static build of wxWidgets 3.0.2 with builtin png and zlib
   ./configure --enable-unicode --disable-shared --with-libpng=builtin --with-zlib=builtin --with-expat=builtin
 
-* Static build of boost_python with minipython
+* Static build of boost_python with minipython(address-model=64 for 64bit)
   ./bootstrap.sh
   ./bjam --user-config=user-config.jam --with-python python-debugging=off threading=multi variant=release link=static runtime-link=static stage
   Sample jam
