@@ -335,3 +335,11 @@ F7           |Insert Dat&e and Time            |Insert date and time at current 
 F8           |&Quick Find                      |Find a string
 Shift-F2     |Go To Previous Bookmark          |Go to the previous bookmark
 Shift-TAB    |&Decrease Indent                 |Decrease the indent of seleted lines
+
+Mouse
+====
+  Shortcut   |              Menu               |           Function
+-------------|---------------------------------|-------------------------------------------------
+Ctrl+MiddleWheel           |Zoom in/Zoom out                      |Zoom in/Zoom out font
+Shift+MiddleWheel           |Scroll horizontal                      |Scroll left/right
+Ctrl+Shift+MiddleWheel           |Scroll horizontal                      |Page left/right
