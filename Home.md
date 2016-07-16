@@ -1,6 +1,6 @@
 Welcome to the madedit-mod wiki!
 
-MadEdit-Mod is a clone of MadEdit with lots of bug fix and enhancement
+MadEdit-Mod is a cross platform text/hex editor base on MadEdit with lots of bug fix and enhancement
 ====
 
  ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- -----
