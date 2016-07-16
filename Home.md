@@ -58,7 +58,6 @@ Reference
 
 Author:
 ====
-Alston Chen <madedit@gmail.com>
 Minggang Li <minggang.li@gmail.com>
 
  ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- ----- -----
@@ -88,3 +87,7 @@ Links:
 [OpenOffice](http://www.openoffice.org/)
 
 [Dictionary download](http://archive.services.openoffice.org/pub/mirror/OpenOffice.org/contrib/dictionaries/)
+
+[Silk Icon set](http://www.famfamfam.com/)
+
+[Fugue Icons](http://p.yusukekamiyamane.com/)
