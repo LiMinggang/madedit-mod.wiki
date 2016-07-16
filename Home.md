@@ -64,17 +64,30 @@ Minggang Li <minggang.li@gmail.com>
 
 Links:
 ====
-[MadEdit](http://sourceforge.net/projects/madedit/)
 [MadEdit-Mod](http://sourceforge.net/projects/madedit-mod/)
+
+[MadEdit](http://sourceforge.net/projects/madedit/)
+
 [wxWidgets](http://www.wxwidgets.org)
+
 [wxDevCpp](http://wxdsgn.sourceforge.net)
+
 [Boost](http://www.boost.org)
+
 [Python](http://www.python.org)
+
 [Open Clip Art Library](http://www.openclipart.org)
+
 [CPP-Markdown](http://sourceforge.net/projects/cpp-markdown/)
+
 [Hunspell](https://sourceforge.net/projects/hunspell/)
+
 [Astyle](https://sourceforge.net/projects/astyle/)
+
 [OpenOffice](http://www.openoffice.org/)
+
 [Dictionary download](http://archive.services.openoffice.org/pub/mirror/OpenOffice.org/contrib/dictionaries/)
+
 [Silk Icon set](http://www.famfamfam.com/)
+
 [Fugue Icons](http://p.yusukekamiyamane.com/)
