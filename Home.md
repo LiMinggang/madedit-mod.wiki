@@ -84,6 +84,8 @@ Links:
 
 [Astyle](https://sourceforge.net/projects/astyle/)
 
+[Uchardet](https://github.com/freedesktop/uchardet/)
+
 [OpenOffice](http://www.openoffice.org/)
 
 [Dictionary download](http://archive.services.openoffice.org/pub/mirror/OpenOffice.org/contrib/dictionaries/)
