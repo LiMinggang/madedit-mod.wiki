@@ -32,6 +32,7 @@ Compile wxWidgets and boost_python
 
 Compile MadEdi-Mod from source code
 ============
+* Run autogen.sh
 * Compile madedit-mod by configure or packaging script
   configure --with-boost=${HOME}/boost_1_56_0 --with-wxdir=${HOME}/wxWidgets-3.0.2
 
