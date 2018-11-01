@@ -3,7 +3,7 @@ Requirements
 * Install developing tools gcc, gcc-c++, gdb, gtk+2/gtk+3, gettext, automake,
   autoconf, aclocal, git, make and rpm-build if you want a rpm package
 
-* Install gtk+2-devel/gtk+3-devel, gettext-devel
+* Install gtk+2-devel/gtk+3-devel, gettext-devel(wxWidgets for gtk+3 has issue on some platforms, eg, ElementaryOS)
 
 * copy wxwin.m4 to usr/share/acloXXX/ or Install wxGTK-devel
 
